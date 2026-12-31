@@ -1,15 +1,10 @@
-# Welcome to the team 🙌
+# Platinamo
 
-[![Platinamo Web Info](https://img.shields.io/website-up-down-aqua-red/https/platinamo.com)][P]
+**Your trusted virtual companion.**
 
-[P]: https://platinamo.com
-<!--
+Platinamo is a digital gaming and virtual-services brand. Explore our game and subscription categories, discover gaming guides and updates, and contact our team to confirm available options.
 
-**Here are some ideas to get you started:**
+- [Official website](https://platinamo.com/) — explore the catalog and contact Platinamo.
+- [Platinamo Journal](https://platinamo.com/updates.html) — game news, guides, stories and updates.
+- [Storefront repository](https://github.com/Platinamo/Platinamo.github.io) — the source for our public website.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-👀 Contribution guidelines - how do team members dive in?
-👩‍💻 Useful resources - where do you keep your docs? Is there anything else the team should know?
-🍪 Fun facts - what is your team's favorite snack?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
